@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishal Luhar | Full-Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#home" class="nav-logo">VL.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="theme-switcher">
+                    <i class="fas fa-sun"></i>
+                    <label class="switch">
+                        <input type="checkbox" id="theme-toggle">
+                        <span class="slider"></span>
+                    </label>
+                    <i class="fas fa-moon"></i>
+                </div>
+                <!-- HAMBURGER MENU ICON -->
+                <div class="hamburger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ========== HERO SECTION ========== -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Hi, I'm Vishal Luhar</h1>
+                <h2 id="hero-subtitle"></h2> <!-- Subtitle will be typed by JS -->
+                <p>A passionate developer building seamless web experiences from India.</p>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/vishal-luhar" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/VishalLuhar0602" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:vishalluhar0602@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+                <a href="#projects" class="btn">View My Work</a>
+            </div>
+            <div class="hero-image">
+                <!-- IMPORTANT: Replace 'profile-pic.jpg' with the path to your professional photo -->
+                <img src="/img/MyImg.jpg" alt="Vishal Luhar" onerror="this.onerror=null;this.src='https://placehold.co/300x300/6200ea/ffffff?text=VL';">
+            </div>
+        </section>
+
+        <!-- ========== ABOUT SECTION ========== -->
+        <section id="about" class="content-section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-container">
+                <div class="about-text">
+                    <p>Final-year Computer Engineering student specializing in Full-Stack Web Development with the MERN stack. I am proficient in building and deploying scalable, user-centric web applications with a strong foundation in Data Structures, Algorithms, and object-oriented programming. I am eager to leverage my hands-on project experience to contribute to a challenging Software Development Engineer role.</p>
+                </div>
+                <div class="education-details">
+                    <h3>Education</h3>
+                    <p><strong>L.D. College Of Engineering, Ahmedabad</strong></p>
+                    <p>Bachelor of Engineering in Computer Engineering</p>
+                    <p>Expected Graduation: July 2026 | GPA: 7.13/10.0</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SKILLS SECTION ========== -->
+        <section id="skills" class="content-section">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <ul>
+                        <li>JavaScript (ES6+)</li>
+                        <li>C++</li>
+                        <li>SQL</li>
+                        <li>HTML5 & CSS3</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>React.js & React Hooks</li>
+                        <li>Bootstrap</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <ul>
+                        <li>Node.js</li>
+                        <li>Express.js</li>
+                        <li>RESTful APIs</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Databases</h3>
+                    <ul>
+                        <li>MongoDB</li>
+                        <li>MySQL</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Developer Tools</h3>
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>Postman</li>
+                        <li>VS Code</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Core Concepts</h3>
+                    <ul>
+                        <li>Data Structures & Algorithms</li>
+                        <li>Object-Oriented Programming (OOP)</li>
+                        <li>DBMS & TDD</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== EXPERIENCE SECTION ========== -->
+        <section id="experience" class="content-section">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="experience-item">
+                <h3>Web Development Intern</h3>
+                <p class="experience-meta">
+                    <span class="company">INFOLABZ</span> | <span class="date">July 2025 – Aug 2025</span>
+                </p>
+                <ul>
+                    <li>Contributed to the development of a dynamic web application, utilizing modern front-end technologies within an Agile team environment.</li>
+                    <li>Developed and implemented reusable UI components in React.js, which reduced development time for new features by an estimated 20%.</li>
+                    <li>Collaborated with the development team to debug issues, write clean code, and participate in code reviews to ensure high-quality software delivery.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ========== PROJECTS SECTION ========== -->
+        <section id="projects" class="content-section">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <img src="/img/LSF.png" alt="Local Service Finder Project" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e1e1e/ffffff?text=Local+Finder';">
+                    <div class="project-info">
+                        <h3>Local Service Finder</h3>
+                        <p>A full-stack web application connecting users with local service professionals. Engineered a secure JWT-based authentication system and designed RESTful APIs. Implemented dynamic filtering with a Geolocation API.</p>
+                        <div class="tech-stack">
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>JWT</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/VishalLuhar0602/Local-Service-Finder" target="_blank" class="btn-secondary">View Code <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <img src="/img/MFW.png" alt="MERN Food Ordering App Project" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e1e1e/ffffff?text=Food+App';">
+                    <div class="project-info">
+                        <h3>MERN Food Ordering Web App</h3>
+                        <p>A comprehensive food ordering platform with features for customers and administrators. Features include secure user registration, cart management, and order history. Includes an admin dashboard for content management.</p>
+                        <div class="tech-stack">
+                             <span>React.js</span>
+                             <span>Node.js</span>
+                             <span>Express.js</span>
+                             <span>MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/VishalLuhar0602/MernFoodWeb" target="_blank" class="btn-secondary">View Code <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ACHIEVEMENTS SECTION ========== -->
+        <section id="achievements" class="content-section">
+            <h2 class="section-title">Achievements & Interests</h2>
+            <div class="achievements-container">
+                 <div class="achievement-item">
+                     <i class="fas fa-code"></i>
+                     <h4>300+ Problems Solved</h4>
+                     <p>On platforms like LeetCode & GeeksForGeeks, focusing on Data Structures & Algorithms.</p>
+                 </div>
+                 <div class="achievement-item">
+                     <i class="fas fa-trophy"></i>
+                     <h4>Hackathon Competitor</h4>
+                     <p>Actively competed in multiple hackathons (e.g., Smart India Hackathon).</p>
+                 </div>
+                 <div class="achievement-item">
+                     <i class="fas fa-book-open"></i>
+                     <h4>Areas of Interest</h4>
+                     <p>Full-Stack Development, System Design, and continuously learning new frameworks.</p>
+                 </div>
+            </div>
+         </section>
+    </main>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <footer id="contact">
+        <h2>Get In Touch</h2>
+        <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Feel free to reach out!</p>
+        <a href="mailto:vishalluhar0602@gmail.com" class="btn">Say Hello</a>
+        <div class="footer-bottom">
+            <p>Designed & Built by Vishal Luhar</p>
+            <div class="footer-socials">
+                <a href="https://linkedin.com/in/vishal-luhar" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/VishalLuhar0602" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
